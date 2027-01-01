@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated floating words -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Sangeetha;AI+%26+ML+Undergraduate;Python+%7C+SQL+%7C+OOP+%7C+AIML Enthusiant+Developer;100%2B+LeetCode+%7C+500%2B+GeeksforGeeks" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Sangeetha;AI+%26+ML+Undergraduate;Python+%7C+SQL+%7C+OOP+%7C+Developer;100%2B+LeetCode+%7C+500%2B+GeeksforGeeks" alt="Typing SVG"/>
 
 <br/>
 
